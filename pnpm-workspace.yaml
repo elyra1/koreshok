@@ -1,0 +1,9 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+
+minimumReleaseAgeExclude:
+  - vite@8.4.4
+
+onlyBuiltDependencies:
+  - esbuild

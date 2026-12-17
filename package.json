@@ -1,0 +1,15 @@
+{
+  "name": "wger-exercises",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@11.24.0",
+  "scripts": {
+    "dev": "pnpm --filter @wger/web dev",
+    "dev:web": "pnpm --filter @wger/web dev",
+    "build:web": "pnpm --filter @wger/web build",
+    "start:mobile": "pnpm --filter @wger/mobile start",
+    "ios": "pnpm --filter @wger/mobile ios",
+    "android": "pnpm --filter @wger/mobile android",
+    "typecheck": "pnpm -r typecheck"
+  }
+}
