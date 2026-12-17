@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Корешок",
+    "slug": "atlas-books",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "atlas-books",
+    "userInterfaceStyle": "light",
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "android": {
+      "package": "com.anonymous.atlasbooks",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#F4F1E8",
+        "monochromeImage": "./assets/monochrome-icon.png"
+      }
+    }
+  }
+}
