@@ -28,7 +28,12 @@ export function Navbar() {
       <div className="container navbar__inner">
         <Link to="/" className="brand" aria-label="Корешок — на главную">
           <span className="brand__mark">
-            <img src="/favicon.svg" alt="" width={38} height={38} />
+            <img
+              src={`${import.meta.env.BASE_URL}favicon.svg`}
+              alt=""
+              width={38}
+              height={38}
+            />
           </span>
           <span className="brand__text">
             <span className="brand__name">КОРЕШОК</span>
